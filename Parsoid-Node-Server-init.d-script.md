@@ -2,7 +2,7 @@
          
         #
         # chkconfig: 35 99 99
-        # description: Node.js /opt/mediawiki/services/parsoid/api/server.js
+        # description: Node.js /opt/services/parsoid/api/server.js
         #
          
         . /etc/rc.d/init.d/functions
@@ -10,7 +10,7 @@
         USER="parsoid"
          
         DAEMON="/usr/bin/node"
-        ROOT_DIR="/opt/mediawiki/services/parsoid/api"
+        ROOT_DIR="/opt/services/parsoid/api"
          
         SERVER="$ROOT_DIR/server.js"
         LOG_FILE="$ROOT_DIR/server.js.log"
