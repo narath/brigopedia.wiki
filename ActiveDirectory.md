@@ -26,6 +26,9 @@ Add something like the following to your LocalSettings.php
       'YOURDOMAIN' => 'cn=USER-NAME,cn=users,dc=domain,dc=org'
     );
     
+    $wgLDAPPreferences = array(
+      'YOURDOMAIN' => array( 'email' => 'mail','realname' => 'displayName','nickname' => 'givenName')
+    );
     
     $wgLDAPEncryptionType = array(
       'YOURDOMAIN' => 'ssl'
