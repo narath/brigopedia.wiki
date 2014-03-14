@@ -13,3 +13,10 @@
 	// OPTIONAL: Enable VisualEditor's experimental code features
 	//$wgVisualEditorEnableExperimentalCode = true;
 	$wgVisualEditorParsoidURL = 'http://localhost:8000';
+
+	// if you have a private wiki you will need these lines to enable parsoid to access 
+	// the mediawiki api (these settings must follow all other group permission settings)
+	if ( $_SERVER['REMOTE_ADDR'] == '127.0.0.1' ) {
+	 $wgGroupPermissions['*']['read'] = true;
+	 $wgGroupPermissions['*']['edit'] = true;
+	}
