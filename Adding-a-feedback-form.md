@@ -1,6 +1,6 @@
 To add a feedback form to your wiki, you will need to
 
-1. Setup a google form that you can post to
+# 1. Setup a google form that you can post to
 
 Create and publish the form.
 
@@ -10,7 +10,7 @@ After the post, copy the url that it posted to, and update that below.
 
 Click on the post request, and look at the data submitted. From that list you can see the fields submitted below that you need to add to the htmlet.
 
-2. copy the htmllet and update it with your form URL.
+# 2. copy the htmllet and update it with your form URL.
 
 ```
 <form action="https://docs.google.com/forms/d/ID_GOES_HERE/formResponse?embedded=true" method="POST" id="ss-form" target="_self" onsubmit="">
@@ -33,11 +33,11 @@ Click on the post request, and look at the data submitted. From that list you ca
 </div></form>
 ```
 
-3. Insert the htmlet in the code
+# 3. Insert the htmlet in the code
 
-   <htmlet>yourhtmletnamehere</htmlet>
+    <htmlet>yourhtmletnamehere</htmlet>
 
-4. Test it
+# 4. Test it
 
-5. For the form responses, add email notification when the form is completed.
+# 5. For the form responses, add email notification when the form is completed.
 
